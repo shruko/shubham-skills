@@ -1,0 +1,4 @@
+interface:
+  display_name: "WinkSend Writing"
+  short_description: "Write clear WinkSend docs, lessons, and guides"
+  default_prompt: "Use $winksend-writing to write or simplify this WinkSend document in everyday English."

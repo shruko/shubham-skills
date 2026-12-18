@@ -1,0 +1,9 @@
+[project]
+name = "content-studio-whisperx"
+version = "1.0.0"
+requires-python = ">=3.12,<3.13"
+dependencies = ["whisperx==3.8.6"]
+
+[tool.uv]
+package = false
+environments = ["sys_platform == 'darwin' and platform_machine == 'arm64'"]

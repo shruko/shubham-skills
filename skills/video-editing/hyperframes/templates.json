@@ -1,0 +1,8 @@
+{
+  "instagram-reel": {"format": "reel", "canvas": {"width": 1080, "height": 1920, "fps": 30}, "captionPreset": "keyword-spotlight", "direction": "Creator hook, evidence on the next beat, then payoff. Keep product proof readable behind the captions."},
+  "youtube-short": {"format": "reel", "canvas": {"width": 1080, "height": 1920, "fps": 30}, "captionPreset": "dynamic-stack", "direction": "Make the opening self-contained. Use type and native motion to emphasize the answer and keep speech moving naturally."},
+  "youtube-long": {"format": "youtube", "canvas": {"width": 1920, "height": 1080, "fps": 30}, "captionPreset": "minimal-premium", "direction": "Open on stakes or proof, then use chapter resets, evidence and room to breathe."},
+  "screen-tutorial": {"format": "youtube", "canvas": {"width": 1920, "height": 1080, "fps": 30}, "captionPreset": "clean-tech", "direction": "Show the actual interface and cursor. Reserve the inset for facecam, keep controls legible and point to confirmed interaction targets."},
+  "facecam-tutorial": {"format": "youtube", "canvas": {"width": 1920, "height": 1080, "fps": 30}, "captionPreset": "minimal-premium", "direction": "Keep gaze and headroom stable. Cut away to proof, reserve zooms for conceptual or procedural emphasis."},
+  "educational-course": {"format": "course", "canvas": {"width": 1920, "height": 1080, "fps": 30}, "captionPreset": "clean-tech", "direction": "Open with the learning outcome, show the underlying model, then demonstrate a worked exercise with pauses to read and practice."}
+}

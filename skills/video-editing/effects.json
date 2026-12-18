@@ -1,0 +1,650 @@
+{
+  "card-spread": {
+    "name": "Card Spread",
+    "variants": {
+      "numbered": {
+        "name": "Numbered Fan",
+        "visual": "noise",
+        "assets": [
+          "foreground"
+        ],
+        "cards": 3
+      },
+      "stack": {
+        "name": "Portrait Stack",
+        "visual": "noise",
+        "assets": [
+          "foreground"
+        ],
+        "cards": 3,
+        "style": "stack"
+      },
+      "deal": {
+        "name": "Dealt Fan",
+        "visual": "fan-build",
+        "assets": [
+          "foreground"
+        ],
+        "cards": 3
+      },
+      "phone": {
+        "name": "Phone Fan",
+        "visual": "phone-fan",
+        "cards": 3
+      }
+    }
+  },
+  "face-frame": {
+    "name": "Face Frame",
+    "variants": {
+      "brackets": {
+        "name": "Fixed Brackets",
+        "visual": "lineup"
+      },
+      "tracked": {
+        "name": "Tracked Brackets",
+        "visual": "locked-on",
+        "assets": [
+          "shot"
+        ],
+        "live": true
+      },
+      "numbered-arc": {
+        "name": "Numbered Arc",
+        "visual": "lineup",
+        "assets": [
+          "foreground"
+        ],
+        "items": [
+          4,
+          9,
+          9
+        ],
+        "style": "numbered-arc"
+      },
+      "phone": {
+        "name": "Phone Inset",
+        "visual": "locked-on",
+        "assets": [
+          "screen"
+        ],
+        "style": "phone"
+      }
+    }
+  },
+  "card-orbit": {
+    "name": "Card Orbit",
+    "variants": {
+      "loop": {
+        "name": "Continuous Orbit",
+        "visual": "orbit",
+        "assets": [
+          "foreground"
+        ],
+        "cards": 1
+      },
+      "slowdown": {
+        "name": "Decelerating Carousel",
+        "visual": "carousel-spin",
+        "assets": [
+          "foreground"
+        ],
+        "cards": 3
+      }
+    }
+  },
+  "camera-push": {
+    "name": "Camera Push",
+    "variants": {
+      "fast": {
+        "name": "Quick Push",
+        "visual": "lean-in",
+        "assets": [
+          "shot"
+        ],
+        "live": true
+      },
+      "slow": {
+        "name": "Slow Push",
+        "visual": "slow-push",
+        "assets": [
+          "shot"
+        ],
+        "live": true
+      }
+    }
+  },
+  "presenter-title": {
+    "name": "Presenter Title",
+    "variants": {
+      "drop": {
+        "name": "Drop Behind Presenter",
+        "visual": "backdrop-word",
+        "assets": [
+          "foreground"
+        ],
+        "text": true
+      },
+      "pop": {
+        "name": "Pop Behind Presenter",
+        "visual": "pop-word",
+        "assets": [
+          "foreground"
+        ],
+        "text": true
+      },
+      "spotlight": {
+        "name": "Spotlight",
+        "visual": "spotlight",
+        "assets": [
+          "foreground"
+        ]
+      },
+      "collage": {
+        "name": "Color Collage",
+        "visual": "red-collage",
+        "assets": [
+          "foreground"
+        ],
+        "text": true
+      },
+      "pastel": {
+        "name": "Pastel Profile",
+        "visual": "pastel-word",
+        "assets": [
+          "foreground"
+        ],
+        "text": true
+      }
+    }
+  },
+  "receipt-print": {
+    "name": "Receipt Print",
+    "variants": {
+      "default": {
+        "name": "Receipt Print",
+        "visual": "the-bill",
+        "text": true,
+        "items": [
+          1,
+          5,
+          30
+        ]
+      }
+    }
+  },
+  "cinematic-grade": {
+    "name": "Cinematic Grade",
+    "variants": {
+      "cool": {
+        "name": "Cool Shadows",
+        "visual": "moody",
+        "assets": [
+          "shot"
+        ],
+        "live": true
+      },
+      "warm": {
+        "name": "Warm Editorial",
+        "visual": "moody",
+        "assets": [
+          "shot"
+        ],
+        "style": "warm",
+        "live": true
+      }
+    }
+  },
+  "grade-reveal": {
+    "name": "Grade Reveal",
+    "variants": {
+      "default": {
+        "name": "Diagonal Wipe",
+        "visual": "swipe",
+        "assets": [
+          "shot"
+        ],
+        "live": true
+      }
+    }
+  },
+  "step-list": {
+    "name": "Step List",
+    "variants": {
+      "paper": {
+        "name": "Paper Checklist",
+        "visual": "todo",
+        "text": true,
+        "items": [
+          1,
+          5,
+          33
+        ]
+      },
+      "pills": {
+        "name": "Progress Pills",
+        "visual": "check-pills",
+        "items": [
+          1,
+          5,
+          24
+        ]
+      },
+      "glass": {
+        "name": "Glass Checklist",
+        "visual": "checklist",
+        "live": true
+      }
+    }
+  },
+  "comment-thread": {
+    "name": "Comment Thread",
+    "variants": {
+      "default": {
+        "name": "Comment Thread",
+        "visual": "comment-box",
+        "text": true
+      }
+    }
+  },
+  "button-switch": {
+    "name": "Button Switch",
+    "variants": {
+      "default": {
+        "name": "Button Switch",
+        "visual": "tap",
+        "text": true,
+        "label": true
+      }
+    }
+  },
+  "freeze-callout": {
+    "name": "Freeze Callout",
+    "variants": {
+      "default": {
+        "name": "Freeze Callout",
+        "visual": "pause-point",
+        "assets": [
+          "still"
+        ]
+      }
+    }
+  },
+  "removal-dialog": {
+    "name": "Removal Dialog",
+    "variants": {
+      "progress": {
+        "name": "Progress Bar",
+        "visual": "uninstall",
+        "text": true
+      },
+      "app-cards": {
+        "name": "App Cards",
+        "visual": "uninstall",
+        "items": [
+          2,
+          3,
+          13
+        ],
+        "style": "app-cards"
+      }
+    }
+  },
+  "video-frame": {
+    "name": "Video Frame",
+    "variants": {
+      "social": {
+        "name": "Social Card",
+        "visual": "reel-frame",
+        "assets": [
+          "shot"
+        ],
+        "live": true
+      },
+      "filmstrip": {
+        "name": "Filmstrip",
+        "visual": "reel-frame",
+        "assets": [
+          "shot"
+        ],
+        "style": "filmstrip",
+        "live": true
+      }
+    }
+  },
+  "falling-keys": {
+    "name": "Falling Keys",
+    "variants": {
+      "default": {
+        "name": "Falling Keys",
+        "visual": "shortcut-rain"
+      }
+    }
+  },
+  "verdict-stamp": {
+    "name": "Verdict Stamp",
+    "variants": {
+      "default": {
+        "name": "Verdict Stamp",
+        "visual": "reject-stamp",
+        "text": true
+      }
+    }
+  },
+  "flip-clock": {
+    "name": "Flip Clock",
+    "variants": {
+      "clock": {
+        "name": "Four-Tile Clock",
+        "visual": "countdown-flip"
+      },
+      "digit": {
+        "name": "Single Digit",
+        "visual": "countdown-flip",
+        "style": "digit"
+      }
+    }
+  },
+  "angled-tunnel": {
+    "name": "Angled Tunnel",
+    "variants": {
+      "default": {
+        "name": "Angled Tunnel",
+        "visual": "rabbit-hole",
+        "assets": [
+          "shot",
+          "foreground"
+        ]
+      }
+    }
+  },
+  "cover-type": {
+    "name": "Cover Type",
+    "variants": {
+      "serif": {
+        "name": "Serif Cover",
+        "visual": "cover-star",
+        "text": true
+      },
+      "bold": {
+        "name": "Bold Cover",
+        "visual": "cover-star",
+        "text": true,
+        "style": "bold"
+      }
+    }
+  },
+  "marker": {
+    "name": "Marker",
+    "variants": {
+      "circle": {
+        "name": "Drawn Circle",
+        "visual": "scribble"
+      },
+      "underline": {
+        "name": "Drawn Underline",
+        "visual": "scribble",
+        "style": "underline"
+      },
+      "handwritten": {
+        "name": "Handwritten Mark",
+        "visual": "crayon-write"
+      },
+      "strike": {
+        "name": "Strike Through",
+        "visual": "huge-strike"
+      }
+    }
+  },
+  "data-widgets": {
+    "name": "Data Widgets",
+    "variants": {
+      "default": {
+        "name": "Live Glass Widgets",
+        "visual": "glass-widgets",
+        "live": true
+      }
+    }
+  },
+  "picture-layout": {
+    "name": "Picture Layout",
+    "variants": {
+      "headline": {
+        "name": "Headline Split",
+        "visual": "split-headline",
+        "assets": [
+          "shot"
+        ],
+        "items": [
+          1,
+          3,
+          24
+        ]
+      },
+      "split": {
+        "name": "Two-Panel Split",
+        "visual": "broll-split",
+        "assets": [
+          "shot",
+          "panel"
+        ]
+      },
+      "card-drop": {
+        "name": "Floating Card",
+        "visual": "card-drop",
+        "assets": [
+          "shot",
+          "panel"
+        ]
+      }
+    }
+  },
+  "edit-tracks": {
+    "name": "Edit Tracks",
+    "variants": {
+      "default": {
+        "name": "Edit Tracks",
+        "visual": "timeline",
+        "assets": [
+          "foreground"
+        ]
+      }
+    }
+  },
+  "headline-card": {
+    "name": "Headline Card",
+    "variants": {
+      "default": {
+        "name": "Two-Line Headline",
+        "visual": "headline-box",
+        "items": [
+          2,
+          2,
+          36
+        ]
+      }
+    }
+  },
+  "proof-wall": {
+    "name": "Proof Wall",
+    "variants": {
+      "profile": {
+        "name": "Profile Proof",
+        "visual": "profile-wall",
+        "assets": [
+          "board",
+          "foreground"
+        ],
+        "live": true
+      },
+      "headlines": {
+        "name": "Headline Proof",
+        "visual": "headline-wall",
+        "assets": [
+          "foreground"
+        ]
+      }
+    }
+  },
+  "ranking-board": {
+    "name": "Ranking Board",
+    "variants": {
+      "default": {
+        "name": "Ranking Board",
+        "visual": "tier-list",
+        "assets": [
+          "logo"
+        ]
+      }
+    }
+  },
+  "print-portrait": {
+    "name": "Print Portrait",
+    "variants": {
+      "dots": {
+        "name": "Dot Reveal",
+        "visual": "dot-reveal",
+        "assets": [
+          "print"
+        ]
+      },
+      "paper": {
+        "name": "Paper Cutout",
+        "visual": "halftone-paper",
+        "assets": [
+          "foreground"
+        ]
+      }
+    }
+  },
+  "glass-chart": {
+    "name": "Glass Chart",
+    "variants": {
+      "default": {
+        "name": "Glass Chart",
+        "visual": "liquid-glass-graph",
+        "live": true
+      }
+    }
+  },
+  "keyword-match": {
+    "name": "Keyword Match",
+    "variants": {
+      "default": {
+        "name": "Keyword Match",
+        "visual": "match-cut",
+        "assets": [
+          "foreground"
+        ]
+      }
+    }
+  },
+  "settings-switches": {
+    "name": "Settings Switches",
+    "variants": {
+      "default": {
+        "name": "Settings Switches",
+        "visual": "apple-toggles"
+      }
+    }
+  },
+  "led-type": {
+    "name": "LED Type",
+    "variants": {
+      "default": {
+        "name": "LED Type",
+        "visual": "led-sign",
+        "assets": [
+          "foreground"
+        ]
+      }
+    }
+  },
+  "side-focus": {
+    "name": "Side Focus",
+    "variants": {
+      "default": {
+        "name": "Side Focus With Charts",
+        "visual": "over-the-shoulder-zoom",
+        "assets": [
+          "shot"
+        ],
+        "live": true
+      }
+    }
+  },
+  "notification-stack": {
+    "name": "Notification Stack",
+    "variants": {
+      "default": {
+        "name": "Notification Stack",
+        "visual": "messages"
+      }
+    }
+  },
+  "profile-grid": {
+    "name": "Profile Grid",
+    "variants": {
+      "default": {
+        "name": "Profile Grid",
+        "visual": "place-in-grid",
+        "assets": [
+          "shot"
+        ]
+      }
+    }
+  },
+  "paper-label": {
+    "name": "Paper Label",
+    "variants": {
+      "default": {
+        "name": "Paper Label",
+        "visual": "tape-label"
+      }
+    }
+  },
+  "resize-box": {
+    "name": "Resize Box",
+    "variants": {
+      "default": {
+        "name": "Resize Box",
+        "visual": "select-resize"
+      }
+    }
+  },
+  "waveform-trim": {
+    "name": "Waveform Trim",
+    "variants": {
+      "default": {
+        "name": "Waveform Trim",
+        "visual": "wave-trim"
+      }
+    }
+  },
+  "logo-connection": {
+    "name": "Logo Connection",
+    "variants": {
+      "default": {
+        "name": "Logo Connection",
+        "visual": "logo-link",
+        "assets": [
+          "left",
+          "right",
+          "foreground"
+        ]
+      }
+    }
+  },
+  "screen-walkthrough": {
+    "name": "Screen Walkthrough",
+    "variants": {
+      "default": {
+        "name": "Screen Walkthrough",
+        "visual": "winksend-walkthrough",
+        "assets": [
+          "screen"
+        ]
+      }
+    }
+  }
+}

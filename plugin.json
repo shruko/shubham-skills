@@ -1,0 +1,30 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "shubham-skills",
+  "version": "1.3.1",
+  "description": "Reusable content production, video editing and software development skills.",
+  "author": {
+    "name": "Shubham Chugh"
+  },
+  "repository": "https://github.com/shruko/shubham-skills",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Shubham Skills",
+        "shortDescription": "Content and development skills",
+        "longDescription": "Create content, develop software, and edit footage in editable HyperFrames projects.",
+        "developerName": "Shubham Chugh",
+        "category": "Marketing",
+        "capabilities": [
+          "Interactive"
+        ],
+        "defaultPrompt": [
+          "Review this code change.",
+          "Plan a six-slide carousel from my notes.",
+          "Use video-editing to cut and caption this Reel."
+        ]
+      }
+    }
+  },
+  "license": "MIT"
+}

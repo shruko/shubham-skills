@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width={{WIDTH}}, height={{HEIGHT}}">
+  <script src="{{GSAP_SRC}}"></script>
+  <style>
+    html, body {
+      width: {{WIDTH}}px;
+      height: {{HEIGHT}}px;
+      margin: 0;
+      overflow: hidden;
+      background: #101014;
+    }
+    #root { position: relative; width: 100%; height: 100%; }
+    #root > .clip { position: absolute; inset: 0; width: 100%; height: 100%; }
+    #root > .broll-pip { inset: auto 6% 12% auto; width: 34%; height: 34%; border-radius: 1.2%; border: 1px solid #fff5; background: #121825; box-shadow: 0 10px 32px #0008; }
+    #root > .broll-screen { inset: 5%; width: 90%; height: 90%; object-fit: contain; }
+    video, img { object-fit: contain; }
+    #root > [data-title-style] {
+      inset: auto;
+      left: 50%;
+      translate: -50% 0;
+      width: max-content;
+      height: auto;
+      max-width: 76%;
+      margin: 0;
+      padding: .12em .3em;
+      border-radius: .18em;
+      background: #141119;
+      color: #fff9ee;
+      font: 700 min(7vw, 8vh) / 1.07 system-ui, sans-serif;
+      text-align: center;
+      text-wrap: balance;
+      overflow-wrap: anywhere;
+    }
+    #root > [data-title-style="editorial"] { font-family: Georgia, serif; font-style: italic; }
+    #root > [data-title-style="showcase"] {
+      left: 8%; translate: none; padding: .42em .56em;
+      color: #e6edfb; background: #111827;
+      font: 650 min(3.25vw,3.25vh)/1.15 ui-monospace,monospace; text-align: left;
+    }
+  </style>
+  {{MOTION_STYLE}}
+  {{CAPTION_STYLE}}
+  <style>{{FONT_FACES}}</style>
+</head>
+<body>
+  <div id="root" data-composition-id="main" data-start="0" data-duration="{{DURATION}}"
+       data-width="{{WIDTH}}" data-height="{{HEIGHT}}" data-fps="{{FPS}}">
+{{CLIPS}}
+  </div>
+  <script>
+    window.__timelines["main"] = gsap.timeline({ paused: true });
+{{CAPTION_SCRIPT}}
+  </script>
+</body>
+</html>

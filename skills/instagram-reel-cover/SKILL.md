@@ -1,0 +1,28 @@
+---
+name: instagram-reel-cover
+description: Create standalone Instagram Reel cover PNGs for @heyshubhamchugh using his supplied photo or video frame and approved cover style. Use for cover-only requests.
+---
+
+## User-specific defaults
+
+Use the current user’s own brand, language, audience, project configuration and goals. Named Shubham, WinkSend or SEO Course examples are optional profiles; apply them only when explicitly relevant to the user’s request. Never assume personal identity or private workspace access.
+
+# Instagram Reel cover
+
+## Canonical repository preflight (mandatory)
+
+The repository is canonical for reusable skills and documentation. For live content operations, use the user's configured private tracker (for example the Content Studio Master Tracker in Google Sheets). Read existing IDs, versions and publication records before proposing or producing content. Update the existing private records only on evidence or user confirmation. Never commit private tracker data, links, identifiers, drafts, metrics or credentials. If access fails, report it rather than inventing a competing tracker. For other users, use their own configured private tracker.
+
+
+Use a supplied reference photo or a usable frame from Shubham's supplied footage. Ask for one if neither is available. Use assets available in the current task and ask for any missing originals.
+
+Read the [shared design director](references/shared/design-system/DESIGN-DIRECTOR.md) for composition and the [Reel-only font list](references/typography.md) for type selection. Plan a topic-specific visual concept and coherent head/neck/torso/gesture, use real typography in hybrid production, and inspect actual crop and spoiler-free art. Do not require manual editing from the user.
+
+For a long-form YouTube thumbnail, use the `youtube-thumbnail` skill.
+
+1. Read the [cover design](references/design.md) and shared [brand guidelines](references/shared/brand-guidelines.md). Identify what the Reel reveals and keep that payoff in the video. Write a short, accurate English or Roman Hinglish hook around the topic, problem, or stakes. Use Devanagari only if explicitly requested.
+2. Choose a frame or natural expression that fits the hook and keeps the payoff out of sight. Prefer compositing the original portrait. Use the available image-editing or generation tool for background extensions, props or reference-based edits when needed. Keep identity, face structure, glasses, beard and natural appearance consistent. If identity drifts, revert to the supplied portrait. Programmatic compositing can place an existing photo and typeset text, but cannot reconstruct Shubham's likeness.
+3. Design for TWO primary surfaces simultaneously: the full-bleed 9:16 Reels-tab cover and its central 3:4 profile-grid crop. Start the creative concept on a native 1080 × 1920 canvas, not a square or small poster that will be padded later. Position the headline, recognizable face and essential topic visual within the profile-grid-safe bounds in the design guide, but let the scene, portrait, lighting, and supporting composition naturally occupy the whole 9:16. The old 880 × 880 mandatory square safe zone is superseded; 1:1 is optional legacy QA only. Include these requirements in every generation and revision prompt. Typeset the headline separately using the actual licensed font files selected from the Reel font list. Keep type editable where supported.
+4. **Native full-bleed production and deterministic export are mandatory.** Inspect actual source dimensions. Use Pillow, ImageMagick, HTML rendering, or an equivalent capable editor to compose/export the exact final canvas. Never shrink a complete cover onto a blurred duplicate, stretched background, mirror fill, solid filler bands, or visible inset poster; do not manufacture padding to pass crop tests. Natural photographic depth-of-field within a coherent scene is fine, not synthetic blur padding. Use native aspect-ratio art, deliberate full-canvas layer composition, or seamless scene-aware outpainting that continues the actual environment, subject and lighting; regenerate if needed. Preserve natural likeness and proportions.
+5. Export `outputs/<cover-name>/cover.png` unless another destination is requested. Reopen the actual PNG and assert decoded dimensions (1080, 1920). Generate actual full 9:16 Reels-tab and central 3:4 profile-grid crop previews, plus a secondary 4:5 preview and safe-area overlay. Inspect at phone/grid-thumbnail sizes. Full 9:16 must look like a complete professionally designed cover in its own right, with no blur padding, tiny inset design, unintended bands or abrupt seams. The 3:4 must independently read as a balanced, legible cover, with complete headline, recognizable face and essential topic visual. Verify the 4:5 preview for headline and focal readability; 1:1 is optional only when requested or needed for a specific surface, never a reason to shrink the primary composition. Compare portrait and copy with sources; check spoilers. If any primary surface fails, redesign and repeat. Inspect the actual Instagram Cover and Profile grid previews when available; do not claim live verification without access.
+6. **Blocking delivery gate:** deliver only the one validated native full-bleed PNG, with separate QA previews as supporting artifacts. Pixel dimensions alone and geometric crop checks alone cannot constitute approval. Both composition and crop quality must pass. If production/QA tooling cannot perform them, report the limitation rather than delivering a padded or unverified image as final. Do not require the user to manually fix the cover.

@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "canvas": {"width": 1080, "height": 1920, "fps": 30},
+  "sources": [
+    {"id": "camera", "path": "footage/camera.mp4", "alignment": "transcripts/camera.json", "gainDb": 0}
+  ],
+  "fullReel": true,
+  "selectedOpening": "question",
+  "openings": [
+    {"id": "question", "reason": "Lead with the viewer's problem", "evidence": "The speaker asks how to find the reply.",
+     "keep": [{"id": "open-question", "source": "camera", "start": 1, "end": 3, "reason": "Complete opening question"}]},
+    {"id": "action", "reason": "Lead with an action", "evidence": "The speaker names the button.",
+     "keep": [{"id": "open-action", "source": "camera", "start": 10, "end": 12, "reason": "Names the button"}]},
+    {"id": "answer", "reason": "Lead with the result", "evidence": "The speaker describes the saved reply.",
+     "keep": [{"id": "open-answer", "source": "camera", "start": 12, "end": 14, "reason": "Complete result line"}]}
+  ],
+  "keep": [
+    {"id": "steps", "source": "camera", "start": 5, "end": 8, "reason": "Show the control and result"},
+    {"id": "result", "source": "camera", "start": 8, "end": 9.8, "reason": "Finish the opening promise"}
+  ],
+  "cuts": [
+    {"id": "pause", "source": "camera", "start": 3.3, "end": 4.7, "decision": "remove", "reason": "Remove the wait after the first take"}
+  ],
+  "scenes": [
+    {"id": "question", "role": "hook", "anchor": {"source": "camera", "start": 1, "end": 3, "keep": "open-question"},
+     "purpose": "Establish the problem", "title": "Reply kahan gaya?"},
+    {"id": "action", "role": "hook", "anchor": {"source": "camera", "start": 10, "end": 12, "keep": "open-action"},
+     "purpose": "Preview the action"},
+    {"id": "answer", "role": "hook", "anchor": {"source": "camera", "start": 12, "end": 14, "keep": "open-answer"},
+     "purpose": "Preview the result"},
+    {"id": "proof", "role": "proof", "anchor": {"source": "camera", "start": 5, "end": 8, "keep": "steps"},
+     "purpose": "Show the approved button and ensuing response",
+     "broll": [{"asset": "proof", "start": 2.1, "duration": 1.5, "offset": 0.5, "purpose": "Show the real interaction"}]},
+    {"id": "payoff", "role": "payoff", "anchor": {"source": "camera", "start": 8, "end": 9.8, "keep": "result"},
+     "purpose": "Show where the reply appeared"}
+  ],
+  "captions": [
+    {"id": "line", "anchor": {"source": "camera", "start": 5.1, "end": 6.7, "keep": "steps"},
+     "text": "Tap karte hi\nreply aa gaya.", "treatment": "backed", "y": 0.79}
+  ],
+  "effects": [
+    {"id": "clock", "effect": "flip-clock",
+     "anchor": {"source": "camera", "start": 8, "end": 9.8, "keep": "result"},
+     "props": {"clock": "00:02", "y": 0.63}}
+  ],
+  "sounds": [
+    {"id": "tap-feedback", "asset": "click", "anchor": {"source": "camera", "start": 5.8, "keep": "steps"},
+     "purpose": "Sync to the actual button state change", "gainDb": -22}
+  ],
+  "assets": [
+    {"id": "proof", "kind": "video", "path": "footage/screen.mp4"},
+    {"id": "click", "kind": "audio", "path": "library:sfx/click.flac"}
+  ]
+}

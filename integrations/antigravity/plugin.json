@@ -1,0 +1,17 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "shubham-skills",
+  "displayName": "Shubham Skills",
+  "version": "1.3.1",
+  "description": "Reusable content production and software development skills.",
+  "author": {
+    "name": "Shubham Chugh"
+  },
+  "repository": "https://github.com/shruko/shubham-skills",
+  "license": "MIT",
+  "suggestedPrompts": [
+    "Review this code change.",
+    "Plan an Instagram carousel.",
+    "Create an editable HyperFrames video project."
+  ]
+}

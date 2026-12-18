@@ -1,0 +1,4 @@
+interface:
+  display_name: "HTML Slides"
+  short_description: "Build browser-based course and pitch decks"
+  default_prompt: "Use $html-slides to build a browser-ready deck from my brief and existing design."

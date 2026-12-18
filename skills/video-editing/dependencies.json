@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "hyperframes": {
+    "repository": "https://github.com/heygen-com/hyperframes.git",
+    "version": "0.10.10",
+    "tag": "v0.10.10",
+    "nodeMinimum": "22.19.0",
+    "skills": [
+      "hyperframes",
+      "hyperframes-cli",
+      "hyperframes-registry",
+      "media-use"
+    ],
+    "license": "Apache-2.0",
+    "release": "https://github.com/heygen-com/hyperframes/releases/tag/v0.10.10",
+    "commit": "792b8494b922c6748f8617c8e858ef8d9f2aaa83",
+    "previousReleases": {
+      "0.9.99": "19238d88c8750149d303bbe821de2c4370dc0e28"
+    }
+  },
+  "gsap": {
+    "version": "3.15.0",
+    "url": "https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js",
+    "sha256": "92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb",
+    "license": "https://gsap.com/standard-license/"
+  },
+  "earshot": {
+    "repository": "https://github.com/Leonxlnx/earshot",
+    "commit": "7a7f7c5c70d4a763a1eca4b3666af7c77e313f97"
+  }
+}

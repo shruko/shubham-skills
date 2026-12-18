@@ -1,0 +1,187 @@
+{
+  "directory": "Content Studio Assets",
+  "folders": [
+    "fonts",
+    "sfx",
+    "logos",
+    "luts",
+    "overlays",
+    "music",
+    "broll",
+    "textures"
+  ],
+  "fonts": [
+    {
+      "file": "Inter.ttf",
+      "url": "https://raw.githubusercontent.com/google/fonts/5026800714d07231937d92eb4cceabf06e05d74e/ofl/inter/Inter%5Bopsz%2Cwght%5D.ttf",
+      "sha256": "29160a80ff49ddcab2c97711247e08b1fab27a484a329ce8b813d820dc559031",
+      "face": {
+        "name": "Inter",
+        "weight": "100 900"
+      }
+    },
+    {
+      "file": "Montserrat-ExtraBold.ttf",
+      "url": "https://raw.githubusercontent.com/JulietaUla/Montserrat/555facfb2a18c72c3c0380f0d9c0f060453a9058/fonts/ttf/Montserrat-ExtraBold.ttf",
+      "sha256": "d3ac6a843d3ba6d5cafd44cf39e437055c8aed7e261010f595f57d3c7b3e2c1b",
+      "face": {
+        "name": "Montserrat",
+        "weight": "800"
+      }
+    },
+    {
+      "file": "InstrumentSerif-Italic.ttf",
+      "url": "https://raw.githubusercontent.com/google/fonts/5026800714d07231937d92eb4cceabf06e05d74e/ofl/instrumentserif/InstrumentSerif-Italic.ttf",
+      "sha256": "08939b8bdf534afec24ae0ef5e03f948940cd9a8fe08e7fecbad040e62327385",
+      "face": {
+        "name": "Instrument Serif",
+        "weight": "400",
+        "style": "italic"
+      }
+    },
+    {
+      "file": "PermanentMarker-Regular.ttf",
+      "url": "https://raw.githubusercontent.com/google/fonts/5026800714d07231937d92eb4cceabf06e05d74e/apache/permanentmarker/PermanentMarker-Regular.ttf",
+      "sha256": "28f82c8a7943cb8e9d599f8554da1d4fc75dbcf69b9885ad6c0611d20c6946c5",
+      "face": {
+        "name": "Permanent Marker",
+        "weight": "400"
+      }
+    },
+    {
+      "file": "Montserrat-Bold.ttf",
+      "url": "https://raw.githubusercontent.com/JulietaUla/Montserrat/555facfb2a18c72c3c0380f0d9c0f060453a9058/fonts/ttf/Montserrat-Bold.ttf",
+      "sha256": "bc6e854971cea46b463be6f9eef4d9cd52f51cfc1fc0dd90c9d3e6483dc0ec61",
+      "face": {"name": "Montserrat", "weight": "700"},
+      "captionOnly": true
+    },
+    {
+      "file": "ArchivoBlack-Regular.ttf",
+      "url": "https://raw.githubusercontent.com/google/fonts/5026800714d07231937d92eb4cceabf06e05d74e/ofl/archivoblack/ArchivoBlack-Regular.ttf",
+      "sha256": "dd9a89a019b4849f66ab75455fe7bdf931311042cbb0f0f97acc061539703180",
+      "face": {"name": "Archivo Black", "weight": "400"},
+      "captionOnly": true
+    },
+    {
+      "file": "Anton-Regular.ttf",
+      "url": "https://raw.githubusercontent.com/google/fonts/5026800714d07231937d92eb4cceabf06e05d74e/ofl/anton/Anton-Regular.ttf",
+      "sha256": "a4ba3a92350ebb031da0cb47630ac49eb265082ca1bc0450442f4a83ab947cab",
+      "face": {"name": "Anton", "weight": "400"},
+      "captionOnly": true
+    },
+    {
+      "file": "SpaceMono-Bold.ttf",
+      "url": "https://raw.githubusercontent.com/google/fonts/5026800714d07231937d92eb4cceabf06e05d74e/ofl/spacemono/SpaceMono-Bold.ttf",
+      "sha256": "405e73d41afb7e5906efce206a326af5c956f38e255f35421c260e861e599c59",
+      "face": {"name": "Space Mono", "weight": "700"},
+      "captionOnly": true
+    },
+    {
+      "file": "open-sauce-one/OpenSauceOne-Black.ttf",
+      "url": "https://raw.githubusercontent.com/marcologous/Open-Sauce-Fonts/1747e4467caf9ecce17690ae6880d86a03e17c41/fonts/ttf/OpenSauceOne-Black.ttf",
+      "sha256": "584efcf576037502b5e475d9ab057caf9df828be535cb55408225426765920b1"
+    },
+    {
+      "file": "open-sauce-one/OpenSauceOne-BlackItalic.ttf",
+      "url": "https://raw.githubusercontent.com/marcologous/Open-Sauce-Fonts/1747e4467caf9ecce17690ae6880d86a03e17c41/fonts/ttf/OpenSauceOne-BlackItalic.ttf",
+      "sha256": "43c9468ca5b0de02ce2afafd6894b3690a4c0ad79bd757d1814961645256c66d"
+    },
+    {
+      "file": "open-sauce-one/OpenSauceOne-Bold.ttf",
+      "url": "https://raw.githubusercontent.com/marcologous/Open-Sauce-Fonts/1747e4467caf9ecce17690ae6880d86a03e17c41/fonts/ttf/OpenSauceOne-Bold.ttf",
+      "sha256": "454798e80de13b627baccb3a3a435d43a577a6ba7f9d5565b6eb1d5f1d186171"
+    },
+    {
+      "file": "open-sauce-one/OpenSauceOne-BoldItalic.ttf",
+      "url": "https://raw.githubusercontent.com/marcologous/Open-Sauce-Fonts/1747e4467caf9ecce17690ae6880d86a03e17c41/fonts/ttf/OpenSauceOne-BoldItalic.ttf",
+      "sha256": "949934ecfd28bdcf116df0df0d829c330f6dc9485e6dfe6ccd2d45637c87e735"
+    },
+    {
+      "file": "open-sauce-one/OpenSauceOne-ExtraBold.ttf",
+      "url": "https://raw.githubusercontent.com/marcologous/Open-Sauce-Fonts/1747e4467caf9ecce17690ae6880d86a03e17c41/fonts/ttf/OpenSauceOne-ExtraBold.ttf",
+      "sha256": "0d5619283d1671253949ab299d714a017646924b54ebad1ce585a9b4a8bce85b"
+    },
+    {
+      "file": "open-sauce-one/OpenSauceOne-ExtraBoldItalic.ttf",
+      "url": "https://raw.githubusercontent.com/marcologous/Open-Sauce-Fonts/1747e4467caf9ecce17690ae6880d86a03e17c41/fonts/ttf/OpenSauceOne-ExtraBoldItalic.ttf",
+      "sha256": "2fa6ea7492be3bae0f589ef964d5e4b3fab2129740145b99ec0107c18a5d5fc3"
+    },
+    {
+      "file": "open-sauce-one/OpenSauceOne-Medium.ttf",
+      "url": "https://raw.githubusercontent.com/marcologous/Open-Sauce-Fonts/1747e4467caf9ecce17690ae6880d86a03e17c41/fonts/ttf/OpenSauceOne-Medium.ttf",
+      "sha256": "661dd21de011279098002e64fdb2413d32f360a52aba6f295cdcc8fc8f9814e0"
+    },
+    {
+      "file": "open-sauce-one/OpenSauceOne-MediumItalic.ttf",
+      "url": "https://raw.githubusercontent.com/marcologous/Open-Sauce-Fonts/1747e4467caf9ecce17690ae6880d86a03e17c41/fonts/ttf/OpenSauceOne-MediumItalic.ttf",
+      "sha256": "ab35ddc855cfe81f0e9e71431161a77d7f0ba6f61bc11c6ab0a523b29223536c"
+    },
+    {
+      "file": "open-sauce-one/OpenSauceOne-Regular.ttf",
+      "url": "https://raw.githubusercontent.com/marcologous/Open-Sauce-Fonts/1747e4467caf9ecce17690ae6880d86a03e17c41/fonts/ttf/OpenSauceOne-Regular.ttf",
+      "sha256": "1deb23aee2954e78adf91ec1986026f72446cf6cf5546e0a7df0ae5fdb9e28b2"
+    },
+    {
+      "file": "open-sauce-one/OpenSauceOne-SemiBold.ttf",
+      "url": "https://raw.githubusercontent.com/marcologous/Open-Sauce-Fonts/1747e4467caf9ecce17690ae6880d86a03e17c41/fonts/ttf/OpenSauceOne-SemiBold.ttf",
+      "sha256": "6a28c639c34fac5b8c70f8cb5252d8a1989422335b61efb5d328a52ade5d5256"
+    },
+    {
+      "file": "open-sauce-one/OpenSauceOne-SemiBoldItalic.ttf",
+      "url": "https://raw.githubusercontent.com/marcologous/Open-Sauce-Fonts/1747e4467caf9ecce17690ae6880d86a03e17c41/fonts/ttf/OpenSauceOne-SemiBoldItalic.ttf",
+      "sha256": "af637ffe42106cfbf6abcbb0813a809b443863beec9c76c7d609addf969070d7"
+    }
+  ],
+  "licenses": {
+    "licenses/Inter-OFL.txt": "https://raw.githubusercontent.com/google/fonts/5026800714d07231937d92eb4cceabf06e05d74e/ofl/inter/OFL.txt",
+    "licenses/OFL.txt": "https://raw.githubusercontent.com/JulietaUla/Montserrat/555facfb2a18c72c3c0380f0d9c0f060453a9058/OFL.txt",
+    "licenses/InstrumentSerif-OFL.txt": "https://raw.githubusercontent.com/google/fonts/5026800714d07231937d92eb4cceabf06e05d74e/ofl/instrumentserif/OFL.txt",
+    "licenses/ArchivoBlack-OFL.txt": "https://raw.githubusercontent.com/google/fonts/5026800714d07231937d92eb4cceabf06e05d74e/ofl/archivoblack/OFL.txt",
+    "licenses/Anton-OFL.txt": "https://raw.githubusercontent.com/google/fonts/5026800714d07231937d92eb4cceabf06e05d74e/ofl/anton/OFL.txt",
+    "licenses/SpaceMono-OFL.txt": "https://raw.githubusercontent.com/google/fonts/5026800714d07231937d92eb4cceabf06e05d74e/ofl/spacemono/OFL.txt",
+    "licenses/PermanentMarker-LICENSE.txt": "https://raw.githubusercontent.com/google/fonts/5026800714d07231937d92eb4cceabf06e05d74e/apache/permanentmarker/LICENSE.txt",
+    "open-sauce-one/OFL.txt": "https://raw.githubusercontent.com/marcologous/Open-Sauce-Fonts/1747e4467caf9ecce17690ae6880d86a03e17c41/Open%20Sauce%20One%20OFL.txt"
+  },
+  "sounds": {
+    "page": "https://kenney.nl/assets/interface-sounds",
+    "downloads": [
+      "https://kenney.nl/media/pages/assets/interface-sounds/fa43c1dd4d-1677589452/kenney_interface-sounds.zip",
+      "https://opengameart.org/sites/default/files/kenney_interfaceSounds.zip"
+    ],
+    "sources": {
+      "Audio/click_001.ogg": "ccfb7fa0cccdd9faec0eb16033c732b1e308d139d80f799161495d58f7adcdb9",
+      "Audio/tick_001.ogg": "9d057b918024c787bbe6c00beed13a7ef72a3fa0c259add3cef36582792f4230",
+      "Audio/pluck_001.ogg": "be97ec4893a02d6eccfb678daa76c83e34cb2583b834ec2593d2641def739fa4",
+      "Audio/drop_001.ogg": "692ee3a6f1821402ca649ff735bee9591dc4846c8098fc7d6a90fd15fa57c1af",
+      "Audio/click_002.ogg": "adcd1f4adc35f1b41bc1b5bbefeff7aa44f2f3f0d96d3199b544140c7c1e761c",
+      "Audio/click_003.ogg": "2fa929138bc3a0f432696588f66eac94b8f6d463905ec8808c6461ce4b054292",
+      "Audio/click_004.ogg": "09e2c1b643b71b9aff9932b4e02d78db116446b9a14b00a5b2a9b28d2668fd8e"
+    },
+    "cues": {
+      "click.flac": [
+        "Audio/click_001.ogg"
+      ],
+      "tick.flac": [
+        "Audio/tick_001.ogg"
+      ],
+      "pop.flac": [
+        "Audio/pluck_001.ogg"
+      ],
+      "impact.flac": [
+        "Audio/drop_001.ogg"
+      ],
+      "typing.flac": [
+        "Audio/click_001.ogg",
+        "Audio/click_002.ogg",
+        "Audio/click_003.ogg",
+        "Audio/click_004.ogg"
+      ]
+    },
+    "typingDelaysMs": [
+      0,
+      84,
+      172,
+      253
+    ]
+  }
+}

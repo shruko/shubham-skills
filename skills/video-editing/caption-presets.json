@@ -1,0 +1,72 @@
+{
+  "highlight-pop": {
+    "fontFile": "ArchivoBlack-Regular.ttf",
+    "size": 6.5,
+    "widthFactor": 92
+  },
+  "soft-pill": {
+    "fontFile": "Montserrat-Bold.ttf",
+    "size": 5.3,
+    "widthFactor": 106
+  },
+  "editorial": {
+    "fontFile": "InstrumentSerif-Italic.ttf",
+    "size": 8.2,
+    "widthFactor": 134
+  },
+  "condensed-impact": {
+    "fontFile": "Anton-Regular.ttf",
+    "size": 8.4,
+    "widthFactor": 105
+  },
+  "mono-reveal": {
+    "fontFile": "SpaceMono-Bold.ttf",
+    "size": 5.3,
+    "widthFactor": 122
+  },
+  "minimal-premium": {
+    "fontFile": "Inter.ttf",
+    "size": 5.4,
+    "widthFactor": 108
+  },
+  "kinetic-type": {
+    "fontFile": "Montserrat-ExtraBold.ttf",
+    "size": 6.4,
+    "widthFactor": 107
+  },
+  "keyword-spotlight": {
+    "fontFile": "Inter.ttf",
+    "size": 5.8,
+    "widthFactor": 106
+  },
+  "editorial-mixed": {
+    "fontFile": "Inter.ttf",
+    "size": 6.0,
+    "widthFactor": 112
+  },
+  "dynamic-stack": {
+    "fontFile": "Montserrat-ExtraBold.ttf",
+    "size": 6.6,
+    "widthFactor": 106
+  },
+  "clean-tech": {
+    "fontFile": "Inter.ttf",
+    "size": 5.4,
+    "widthFactor": 108
+  },
+  "cinematic-reveal": {
+    "fontFile": "Inter.ttf",
+    "size": 5.5,
+    "widthFactor": 114
+  },
+  "marker-emphasis": {
+    "fontFile": "Montserrat-Bold.ttf",
+    "size": 5.8,
+    "widthFactor": 116
+  },
+  "glass-style": {
+    "fontFile": "Inter.ttf",
+    "size": 5.4,
+    "widthFactor": 112
+  }
+}
